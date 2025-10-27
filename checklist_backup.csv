@@ -1,0 +1,11 @@
+Criterio,Descripción,Puntaje,Cumple
+Creación de Respaldo Lógico,Ejecuta pg_dump correctamente con formato custom (-Fc) y genera archivo .dump válido,1.0,
+Verificación de Integridad,Utiliza pg_restore --list para verificar que el respaldo no está corrupto,1.0,
+Simulación de Pérdida de Datos,Elimina exitosamente tabla con DROP TABLE y confirma su inexistencia,1.0,
+Restauración de Base de Datos,Ejecuta pg_restore correctamente y recupera tabla eliminada,1.0,
+Validación Post-Restauración,Verifica que los datos restaurados coinciden con el backup (SELECT COUNT),1.0,
+Respaldo Físico con pg_basebackup,Crea respaldo completo del cluster en directorio separado usando pg_basebackup,1.0,
+Automatización con Crontab,Configura correctamente crontab con sintaxis válida para respaldos automáticos,1.0,
+Gestión de Logs,Genera archivo de log con timestamps y registra operaciones ejecutadas,1.0,
+Manejo de Errores,Implementa validaciones (verificar BD existe, PostgreSQL activo, permisos adecuados),1.0,
+Documentación y Evidencia,Incluye capturas de pantalla de pasos críticos y entrega archivo ZIP con nomenclatura correcta,1.0,
